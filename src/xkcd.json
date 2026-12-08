@@ -26654,5 +26654,13 @@
         "image": "https://imgs.xkcd.com/comics/canal_construction.png",
         "alt": "It was put back in place fairly quickly after the canal was constructed, but after a few incidents over the years, there are now signs warning passengers transiting the canal not to grab the North America side and yank firmly.",
         "transcript": ""
+    },
+    "xkcd-3334": {
+        "id": 3334,
+        "date": 1796644800,
+        "title": "Metacleaner",
+        "image": "https://imgs.xkcd.com/comics/metacleaner.png",
+        "alt": "UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting.",
+        "transcript": ""
     }
 }
